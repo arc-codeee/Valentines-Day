@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A Special Surprise ❤️</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        font-family: 'Georgia', serif;
+    }
+
+    body {
+        margin: 0;
+        height: 100vh;
+        /* Updated: Light Pink to Rose Gradient */
+        background: radial-gradient(circle, #fff0f5 0%, #ffb6c1 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        color: #d02090; 
+    }
+
+    .heart-bg {
+        position: absolute;
+        top: -10%;
+        color: rgba(255, 20, 147, 0.4);
+        font-size: 20px;
+        user-select: none;
+        animation: fall linear forwards;
+        z-index: 1;
+    }
+
+    @keyframes fall {
+        to { transform: translateY(110vh); }
+    }
+
+    .container {
+        text-align: center;
+        z-index: 10;
+        padding: 20px;
+        width: 100%;
+        max-width: 450px;
+    }
+
+    #gift-screen, #flower-screen, #message-screen, #yesMessage, #final-screen {
+        cursor: pointer;
+    }
+
+    .display-gif {
+        width: 100%;
+        max-width: 250px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(255, 20, 147, 0.2);
+        margin-bottom: 20px;
+    }
+
+    .intro-text {
+        font-style: italic;
+        color: #ff1493; /* Deep Pink */
+        line-height: 1.6;
+        font-size: 1.1rem;
+    }
+
+    .small-tap {
+        font-size: 0.75rem;
+        color: #8b0000; /* Deep Red hint text */
+        opacity: 0.6;
+        display: block;
+        margin-top: 15px;
+        animation: blink 2s infinite;
+    }
+
+    @keyframes blink {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.7; }
+    }
+
+    #flower-screen, #message-screen, .question-box, #final-screen {
+        display: none;
+    }
+
+    .distance-text {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        color: #c71585; /* Medium Violet Red */
+        text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+    }
+
+    .question-box {
+        background: rgba(255, 255, 255, 0.85); /* Light glassy box */
+        padding: 40px;
+        border-radius: 25px;
+        border: 2px solid #ff69b4;
+        border-top: 8px solid #ff0000; /* Red top border preserved */
+        box-shadow: 0 15px 40px rgba(255, 105, 180, 0.3);
+        animation: fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    .question-box h1 {
+        color: #ff0000; /* Red Heading preserved */
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    }
+
+    .buttons { 
+        position: relative; 
+        height: 140px; 
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 1.1rem;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        height: fit-content;
+        z-index: 15;
+    }
+
+    #yesBtn { background: #ff1493; color: white; }
+    #noBtn { background: #ffc0cb; color: #d02090; }
+
+    .tease-text {
+        font-size: 0.7rem;
+        color: #ff1493;
+        opacity: 0.7;
+        margin-top: 10px;
+        font-style: italic;
+    }
+
+    .yes-message { display: none; }
+
+    .personal-note {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        color: #ff1493; 
+        font-weight: bold;
+        padding: 10px;
+        animation: slideUp 1s ease;
+    }
+
+    .final-note {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: #ff0000; /* Final text in Red */
+        margin-top: 20px;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        line-height: 1.4;
+    }
+
+    @keyframes slideUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div id="gift-screen">
+        <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnpqejlvNmd4NnU1d3h2azg2eWhxcTB6aWk2czdrOGM4MW16Zmp3eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rzuXNUP9o4W79Np7kr/giphy.gif" class="display-gif" alt="Cute Valentine GIF">
+        <p class="intro-text">
+            From miles away, but close in heart.<br>
+            <span class="small-tap">(Tap to continue)</span>
+        </p>
+    </div>
+
+    <div id="flower-screen">
+        <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnU3eGM5cWF2c3Y0NXF0d2N0Z2R3ZW4xYXFuNW1vdDV3ZDIweWNiayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/6Ee25N9KcBPtSrJFVz/giphy.gif" class="display-gif" alt="Flowers GIF">
+        <p class="intro-text">
+            Before anything else, heres a flowers for you my pretty future wife <br>
+            <span class="small-tap">(Tap to continue)</span>
+        </p>
+    </div>
+
+    <div id="message-screen">
+        <p class="distance-text">
+            Distance can’t stop me <br>from loving you this way.<br>
+            No matter how far apart we are,<br>
+            my feelings for you stay the same.<br><br>
+            So I just want to ask you…
+        </p>
+        <span class="small-tap">(Tap to continue)</span>
+    </div>
+
+    <div class="question-box" id="questionBox">
+        <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWdqejN3NDJ1MGE2ampqNnQ5NHZybWJ3NHN2anJ1bXJzZWljYzUyaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/sc54SIQ5QekyhMvat9/giphy.gif" class="display-gif" alt="Ask GIF">
+        <h1 id="questionHeading">Will you be my Valentine?</h1>
+        <div class="buttons" id="btnContainer">
+            <button id="yesBtn">Yes</button>
+            <button id="noBtn">No</button>
+        </div>
+        <p id="hint" class="tease-text">try to click the no babe, the website won't allow you</p>
+
+        <div class="yes-message" id="yesMessage">
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHcyZWIxMjJxb205b2czNnV6b2ZmNW5ocGh3dTloYndhdms0dWkzMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IzXiddo2twMmdmU8Lv/giphy.gif" class="display-gif" alt="Happy Valentine GIF">
+            <div class="personal-note">
+                Babe! I'm really glad u said YES! I wish I was there with you right now but distance ain’t stopping nothing we still finna make Valentine’s Day absolutely special. I love you so much babe, and I’m so lucky you’re mine
+            </div>
+            <span class="small-tap">(One last tap...)</span>
+        </div>
+    </div>
+
+    <div id="final-screen">
+        <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3NwNmwwOHh1cGFjcTdld2RkN3h2cm1jMDEzMmRidHF5anNsZTh1bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1JmGiBtqTuehfYxuy9/giphy.gif" class="display-gif" alt="Final Celebration GIF">
+        <div class="final-note">
+            Happy Valentine's Day!<br>
+            See you soonest, my Baby! <br>
+            💖
+        </div>
+    </div>
+</div>
+
+<script>
+    const giftScreen = document.getElementById("gift-screen");
+    const flowerScreen = document.getElementById("flower-screen");
+    const messageScreen = document.getElementById("message-screen");
+    const questionBox = document.getElementById("questionBox");
+    const finalScreen = document.getElementById("final-screen");
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const yesMessage = document.getElementById("yesMessage");
+    const btnContainer = document.getElementById("btnContainer");
+    const hintText = document.getElementById("hint");
+    const heading = document.getElementById("questionHeading");
+
+    giftScreen.addEventListener("click", () => {
+        giftScreen.style.display = "none";
+        flowerScreen.style.display = "block";
+    });
+
+    flowerScreen.addEventListener("click", () => {
+        flowerScreen.style.display = "none";
+        messageScreen.style.display = "block";
+    });
+
+    messageScreen.addEventListener("click", () => {
+        messageScreen.style.display = "none";
+        questionBox.style.display = "block";
+    });
+
+    noBtn.addEventListener("mouseover", moveNoButton);
+    noBtn.addEventListener("touchstart", (e) => { e.preventDefault(); moveNoButton(); });
+
+    function moveNoButton() {
+        noBtn.style.position = "absolute";
+        const maxX = btnContainer.clientWidth - noBtn.offsetWidth;
+        const maxY = btnContainer.clientHeight - noBtn.offsetHeight;
+        noBtn.style.left = Math.floor(Math.random() * maxX) + "px";
+        noBtn.style.top = Math.floor(Math.random() * maxY) + "px";
+    }
+
+    yesBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        heading.style.display = "none";
+        btnContainer.style.display = "none";
+        hintText.style.display = "none";
+        const qBoxImg = questionBox.querySelector('img.display-gif:not(#yesMessage img)');
+        if (qBoxImg) qBoxImg.style.display = "none";
+        yesMessage.style.display = "block";
+    });
+
+    yesMessage.addEventListener("click", () => {
+        questionBox.style.display = "none";
+        finalScreen.style.display = "block";
+    });
+
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.classList.add('heart-bg');
+        // Randomly pick pink/red hearts
+        const types = ['💖', '❤️', '🌸'];
+        heart.innerHTML = types[Math.floor(Math.random() * types.length)]; 
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 5000);
+    }
+    setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
